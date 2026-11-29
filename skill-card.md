@@ -73,7 +73,7 @@ Mitigation: Prefer the host's real-time multi-wordcheck workflow when available 
 
 ## Skill Version(s):
 
-3.3.0 (source: `SKILL.md` frontmatter + `_meta.json`; 三者须一致，2026-11-11 对齐)
+3.3.1 (source: `SKILL.md` frontmatter + `_meta.json`; 三者须一致，2026-11-30 对齐)
 
 ## Ethical Considerations:
 
