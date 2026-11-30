@@ -1,5 +1,8 @@
 # emoji-sticker-cn · 中文表情包生成合规助手
 
+> 想做能直接上架的中文平台表情包？emoji-sticker-cn 是一个表情包生成合规助手，覆盖微信/小红书/抖音的尺寸硬约束 + 违禁词校验 + 平台规范巡检，支持零成本程序化动画 GIF。用法：给它一张图或一段描述，说「做成表情包」。
+
+
 把「一张图 / 一段描述」变成**可直接上架或发布的中文平台表情包**。
 
 GitHub / ClawHub 上的表情包 skill 大多只管「生成」,普遍忽略两件在中国平台致命的事:
@@ -122,3 +125,7 @@ python3 scripts/check_compliance.py "全网最低价,加微信详聊" --platform
 ## License
 
 [MIT](./LICENSE)
+
+---
+
+巴扎嘿（AI 实操分享）· 博客：bonnieai.me · 更多 skill：ClawHub @bonniegeng-max
